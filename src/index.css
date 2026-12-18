@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #FAF6EE;
+    background-image: radial-gradient(#D8CFC0 1px, transparent 1px);
+    background-size: 22px 22px;
+    color: #1E293B;
+  }
+}
+
+/* Tarjeta editorial estilo Nicky Case */
+.editorial-card {
+  background-color: #FFFDF8;
+  border: 2px solid #1E293B;
+  border-radius: 1rem;
+  box-shadow: 3px 3px 0px #1E293B;
+}
+
+.editorial-btn {
+  border: 2px solid #1E293B;
+  box-shadow: 2px 2px 0px #1E293B;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+
+.editorial-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #1E293B;
+}
+
+.editorial-btn:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #1E293B;
+}
+
+.editorial-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Sliders táctiles con alto contraste */
+input[type='range'].eee-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: #E7DFD1;
+  border: 1.5px solid #1E293B;
+  outline: none;
+}
+
+input[type='range'].eee-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--thumb-color, #1E293B);
+  border: 2px solid #1E293B;
+  box-shadow: 1px 1px 0px #1E293B;
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+input[type='range'].eee-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type='range'].eee-slider:disabled::-webkit-slider-thumb {
+  cursor: not-allowed;
+  background: #94A3B8;
+}
+
+input[type='range'].eee-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--thumb-color, #1E293B);
+  border: 2px solid #1E293B;
+  box-shadow: 1px 1px 0px #1E293B;
+  cursor: pointer;
+}
