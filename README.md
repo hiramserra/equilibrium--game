@@ -1,5 +1,7 @@
 # La Evolución del Equilibrio — Simulador Visual e Interactivo de Teoría de Juegos Evolutiva (EEE)
 
+🌐 **Demo en vivo (GitHub Pages):** https://hiramserra.github.io/equilibrium--game/
+
 Aplicación web **100% estática, gratuita ($0 USD), interactiva y gamificada en español**, inspirada en *The Evolution of Trust* de Nicky Case y lista para publicarse en **GitHub Pages**.
 
 ## Motores incluidos
